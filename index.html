@@ -460,6 +460,7 @@ footer {
 <li><strong>值域 BIT ＋離散化</strong>：把「數逆序對」變成「值域上的前綴計數」</li>
 <li><strong>線段樹 (segment tree)</strong>：節點存可合併資訊（min／max／和／GCD…），區間查詢＋單點改</li>
 <li><strong>懶標記 (lazy propagation)</strong>：區間改暫存在高層節點，用到才下推——「區間改＋區間查」的通用框架</li>
+<li><strong>節點設計</strong>：線段樹不只能存 min／max——只要「兩段的資訊能合併成一段」就能放進節點（前綴和的最小值、顏色段數、合成函數…）；懶標記同理，只要「標記能疊加、能套用到整段」就行</li>
 <li>選擇心法：<strong>查詢可前綴相減（和、計數）→ BIT；不可相減（min／max）或需區間改區間查 → 線段樹</strong></li></ul></details><div class="table-wrap"><table><thead><tr><th>#</th><th>題目</th><th>來源</th><th>解答</th></tr></thead><tbody><tr><td class="idx">1</td><td><a href="https://zerojudge.tw/ShowProblem?problemid=e406" target="_blank" rel="noopener">e406. Binary Indexed Tree 練習題</a></td><td>ZeroJudge</td><td class="nosol">—</td></tr>
 <tr><td class="idx">2</td><td><a href="https://zerojudge.tw/ShowProblem?problemid=e409" target="_blank" rel="noopener">e409. Segment Tree 練習</a></td><td>ZeroJudge</td><td><a class="sol" href="https://github.com/BeanSamuel/cpp_practice/blob/main/templates/Segment_Tree_template.cpp" target="_blank" rel="noopener">解答</a></td></tr>
 <tr><td class="idx">3</td><td><a href="https://zerojudge.tw/ShowProblem?problemid=e437" target="_blank" rel="noopener">e437. Segment Tree 練習2 + 區間修改</a></td><td>ZeroJudge</td><td class="nosol">—</td></tr>
